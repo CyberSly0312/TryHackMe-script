@@ -1,1 +1,1 @@
-# TryHackMe-script
+# TryHackMe-
